@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=26&duration=2800&pause=25000&color=667085&center=true&vCenter=true&width=360&height=42&lines=you+are+visitor+no." alt="You are visitor number" />
 
-<img src="https://komarev.com/ghpvc/?username=knockknock10&label=%20&color=667085&style=flat&base=620" alt="Profile visitor count" />
+<img src="https://sanjeev-visitor-counter.sanjeevkumar-s.workers.dev/" alt="Profile visitor count" />
 
 <br />
 
